@@ -1,6 +1,6 @@
 fx_version 'cerulean'
 games { 'gta5' }
-author 'author'
+author 'Papito'
 
 client_scripts {
     'client.lua'
